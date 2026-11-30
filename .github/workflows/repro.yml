@@ -1,6 +1,8 @@
 name: repro
 on: [push, workflow_dispatch]
-permissions: {}
+# contents: read only because this scratch repo is private (rustlings is public)
+permissions:
+  contents: read
 jobs:
   # Exact copy of the msrv-dev-check job steps
   as-is:
